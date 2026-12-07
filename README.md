@@ -16,8 +16,8 @@ Right now I'm learning the MEAN stack (MongoDB, Express, Angular, Node.js) at Cr
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [MovieRepo](https://github.com/Mohamed-said57/Iti-Laravel-Project) | Cinema management system with a role-based admin dashboard, movie CRUD, a REST API with token auth and a Gemini chatbot | Laravel, PHP, MySQL, Blade |
-| [Mini Shop](https://github.com/Mohamed-said57/NTI-Final-Project) | Online shop with product search, a persistent cart and login | HTML, CSS, JavaScript, Bootstrap |
+| [MovieRepo](https://github.com/Mohamed-said57/movierepo) | Cinema management system with a role-based admin dashboard, movie CRUD, a REST API with token auth and a Gemini chatbot | Laravel, PHP, MySQL, Blade |
+| [Mini Shop](https://github.com/Mohamed-said57/mini-shop) | Online shop with product search, a persistent cart and login | HTML, CSS, JavaScript, Bootstrap |
 | [Event Scheduler](https://github.com/Mohamed-said57/Event-Scheduler) | Console event manager that stores events in a text file | C++ |
 | [Sorting & Searching](https://github.com/Mohamed-said57/Sorting_AAD) | Algorithm exercises written from scratch | C++ |
 

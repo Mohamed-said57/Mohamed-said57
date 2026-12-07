@@ -2,7 +2,7 @@
 
 Full-stack developer from Egypt. I build web apps end to end and I lean backend: Laravel and PHP on the server, MySQL underneath, and clean HTML, CSS and JavaScript on top.
 
-Right now I'm learning the MEAN stack (MongoDB, Express, Angular, Node.js) at Creativa Tanta under NTI.
+Right now I'm learning the MEAN stack (MongoDB, Express, Angular, Node.js) at NTI.
 
 **What I work with**
 
